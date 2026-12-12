@@ -14,9 +14,11 @@ on:
     types: [ do-release ]
 
 permissions:
+permissions:
   contents: write
   packages: write
   id-token: write
+  pull-requests: write
 
 jobs:
   release:
